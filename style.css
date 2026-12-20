@@ -1,0 +1,27 @@
+body { font-family: Arial; margin: 0; background: #f3e5f5; }
+
+nav { background: #4a148c; padding: 15px; text-align: center; }
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #ffca28; }
+
+.hero { background: linear-gradient(to right, #6a1b9a, #e91e63); color: white; text-align: center; padding: 80px 20px; }
+.hero h1 { font-size: 44px; margin: 0; }
+
+.btn { background: #ffca28; color: #222; padding: 10px 25px; text-decoration: none; border-radius: 25px; display: inline-block; margin-top: 15px; font-weight: bold; }
+
+h2 { text-align: center; color: #6a1b9a; margin: 40px 0 20px; }
+
+.cards { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; padding: 0 20px; }
+.card { background: white; width: 200px; padding: 20px; border-radius: 15px; text-align: center; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); border-top: 6px solid #e91e63; }
+.icon { font-size: 45px; }
+
+.form-box { background: white; width: 320px; margin: 0 auto; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, select { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; border: 1px solid #aaa; border-radius: 8px; }
+button { width: 100%; margin-top: 20px; padding: 10px; background: #6a1b9a; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; }
+button:hover { background: #4a148c; }
+
+.message { text-align: center; padding: 60px 20px; }
+.message h1 { color: #2e7d32; }
+
+footer { background: #222; color: white; text-align: center; padding: 15px; margin-top: 40px; }
